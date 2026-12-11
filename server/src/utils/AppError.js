@@ -1,0 +1,9 @@
+// An error we throw on purpose, carrying the HTTP status to send back
+class AppError extends Error {
+  constructor(message, statusCode = 400, details) {
+    super(message);
+    this.statusCode = statusCode;
+    this.details = details;
+  }
+}
+module.exports = AppError;
